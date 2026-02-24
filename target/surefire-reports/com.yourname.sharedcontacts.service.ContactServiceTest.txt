@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.yourname.sharedcontacts.service.ContactServiceTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.851 s -- in com.yourname.sharedcontacts.service.ContactServiceTest
